@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "cis_nginx_baseline",
+  "project_id": "0ab6b631-4b19-49d4-b1fb-75504f8bfd7e"
+}
